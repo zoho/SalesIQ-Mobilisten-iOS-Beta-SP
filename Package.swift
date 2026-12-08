@@ -4,7 +4,7 @@
 import PackageDescription
 
 // Only needed for the main SDK, which is too large (>100 MB) to commit and is served as a release asset.
-let mobilisten_version = "v11.2.0-beta"
+let mobilisten_version = "11.2.0-beta"
 
 let package = Package(
     name: "Mobilisten",
