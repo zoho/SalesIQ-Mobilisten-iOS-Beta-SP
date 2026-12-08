@@ -37,7 +37,7 @@ let package = Package(
         // SDK
         .binaryTarget(
             name: "Mobilisten",
-            url: "https://github.com/zoho/SalesIQ-Mobilisten-iOS-SP/releases/download/\(mobilisten_version)/MobilistenMain.zip",
+            url: "https://github.com/zoho/SalesIQ-Mobilisten-iOS-Beta-SP/releases/download/\(mobilisten_version)/MobilistenMain.zip",
             checksum: "84c7d55553039c2419ffc6d26baac5d784fd7fbff05f47a44acb931078f9bc38"),
         .binaryTarget(
             name: "MobilistenCore",
